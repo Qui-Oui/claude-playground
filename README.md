@@ -1,6 +1,6 @@
 # claude-playground
 
-A small sandbox repo used to try out working with Claude Code, including openning pull requests end to end.
+A small sandbox repo used to try out working with Claude Code, including opening pull requests end to end.
 
 ## What's here
 
